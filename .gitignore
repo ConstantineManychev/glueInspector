@@ -1,0 +1,12 @@
+
+/target/
+
+__pycache__/
+*.py[cod]
+
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+.DS_Store
+Thumbs.db
